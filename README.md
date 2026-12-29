@@ -20,6 +20,12 @@ I built these two browser tools to catch mistakes before a campaign goes live. B
 
 UTMKit started with a small problem. The ampersand in `Research & Development` split a tracking value in two. Learning to test that case with `URLSearchParams` led me to build a tool for checking a whole batch of links.
 
+## Open-source contributions
+
+**[ContriDeck #20](https://github.com/SiddheshCodes4554/ContriDeck/pull/20) · Merged December 29, 2026** · [Maintainer review](https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033)
+
+For my first merged contribution to another project, I wrote a README example explaining how ContriDeck calculates merge rate. Of eight imported pull requests, four were complete and three had merged. That’s **3 out of 4, or 75%**. I also showed readers how to verify missing check results on GitHub.
+
 ## Analytics projects
 
 - [Cyclistic](https://github.com/neilangelomartinez/cyclistic-bike-sharing) explores how casual riders and annual members use a bike-sharing service.
