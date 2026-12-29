@@ -22,9 +22,15 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-**[ContriDeck #20](https://github.com/SiddheshCodes4554/ContriDeck/pull/20) · Merged December 29, 2026** · [Maintainer review](https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033)
+I’ve had **5 pull requests merged across 5 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
 
-For my first merged contribution to another project, I wrote a README example explaining how ContriDeck calculates merge rate. Of eight imported pull requests, four were complete and three had merged. That’s **3 out of 4, or 75%**. I also showed readers how to verify missing check results on GitHub.
+- **[AutoXGB #676](https://github.com/esploro-group/autoxgb/pull/676)** — Added seasonal comparisons to forecast validation.
+- **[Composa Kit #50](https://github.com/malik-mueez/composa-kit/pull/50)** — Separated chart logic from React and added five tests.
+- **[ML Failure Lab #177](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177)** — Added runnable examples and tests for prediction CSVs.
+- **[Smart Link Intelligence #223](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/223)** — Fixed highlighting and hover behavior on the analytics map.
+- **[ContriDeck #20](https://github.com/SiddheshCodes4554/ContriDeck/pull/20)** — Explained how partial imports affect the displayed merge rate.
+
+My [first merged PR](https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033) came from a question I’d ask as an analyst. How can three merges out of eight imported pull requests give a 75% merge rate? Only four were complete, so the denominator was four.
 
 ## Analytics projects
 
