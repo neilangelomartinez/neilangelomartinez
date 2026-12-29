@@ -1,7 +1,7 @@
 ![Neil Martinez — Building at the intersection of data, marketing and AI.](./banner.svg)
 
 <p align="center">
-  <strong>Performance marketer · Former data analyst · Aspiring AI developer</strong><br>
+  <strong>AI-Powered Marketer &amp; AI Builder</strong><br>
   Philippines &nbsp;·&nbsp; <a href="https://neilangelomartinez.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/neilangelomartinez/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:neilangelomartinez@gmail.com">Email</a>
 </p>
 
@@ -9,18 +9,26 @@ I started in data analytics. Today I run Meta ads for e-commerce and service bra
 
 My favorite part of the work is connecting what happens in a report to what someone sees on screen. I’ve built landing pages for different markets, created AI influencers, and generated images and videos for ads.
 
-## What I’m learning to build
+## Open-source tools
 
-I’m learning Python, JavaScript and TypeScript through small projects as I prepare for my first open-source contribution. I use Codex and Antigravity to explore solutions, write tests and review changes.
+I built these two browser tools to catch mistakes before a campaign goes live. Both run locally without an account.
 
-One recent exercise started with a familiar tracking problem. A campaign URL turned `Research & Development` into `Research ` because the ampersand started a new query parameter. I learned how `URLSearchParams` preserves the full value and how to test it with plus signs and non-English text.
+| Tool | What you can do | Source |
+| --- | --- | --- |
+| [UTMKit](https://neilangelomartinez.github.io/utmkit/) | Build and validate tracking URLs, process a CSV and generate QR codes. | [TypeScript library and app](https://github.com/neilangelomartinez/utmkit) |
+| [Creative Inspector](https://neilangelomartinez.github.io/creative-inspector/) | Inspect media, preview safe zones and export placement checks without uploading files. | [Code and tests](https://github.com/neilangelomartinez/creative-inspector) |
 
-## My 2027 open-source roadmap
+UTMKit started with a small problem. The ampersand in `Research & Development` split a tracking value in two. Learning to test that case with `URLSearchParams` led me to build a tool for checking a whole batch of links.
 
-- [ ] Contribute a tested fix or new test coverage to an existing project.
-- [ ] Build a UTM validator that catches tracking errors before a campaign goes live.
-- [ ] Publish a tool that checks ad dimensions, video duration and file formats locally.
-- [ ] Maintain a project by reviewing contributions and responding to user feedback.
+## Analytics projects
+
+- [Cyclistic](https://github.com/neilangelomartinez/cyclistic-bike-sharing) explores how casual riders and annual members use a bike-sharing service.
+- [Customer segmentation](https://github.com/neilangelomartinez/customer-segmentation-python) uses Python to explore groups of shoppers for campaign targeting.
+- [Olist](https://github.com/neilangelomartinez/olist-ecommerce-analysis) brings Brazilian e-commerce data into Power BI.
+
+## What I’m learning in 2027
+
+I’m developing my Python and TypeScript skills through test coverage, documentation and contributions to existing projects. I use Codex and Antigravity to explore ideas, test changes and review code.
 
 ## Tools I use
 
