@@ -1,39 +1,33 @@
-<h1 align="center">Hi 👋, I'm Neil Martinez</h1>
-<h3 align="center">Performance Media Buyer &amp; Marketing VA · Meta Ads + AI Creative 🇵🇭</h3>
+![Neil Martinez — Building at the intersection of data, marketing and AI.](./banner.svg)
 
 <p align="center">
-I run Meta ads for eCommerce and service brands in the US, Hong Kong, and the Philippines.
-Two years in, I build ad systems that bring in leads and sales at a profit, and I use AI to
-make ad images and build landing pages so tests go live faster.
+  <strong>Performance marketer · Former data analyst · Aspiring AI developer</strong><br>
+  Philippines &nbsp;·&nbsp; <a href="https://neilangelomartinez.github.io/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/neilangelomartinez/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:neilangelomartinez@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="https://neilangelomartinez.github.io/"><b>🌐 Portfolio</b></a> &nbsp;·&nbsp;
-  <a href="https://bit.ly/neilmartinez-linkedin"><b>💼 LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:neilangelomartinez@gmail.com"><b>📫 Email</b></a>
-</p>
+I started in data analytics. Today I run Meta ads for e-commerce and service brands in the US, Hong Kong and the Philippines. Across the accounts I’ve managed, those campaigns have delivered **975M+ impressions** and **259K purchases**.
 
----
+My favorite part of the work is connecting what happens in a report to what someone sees on screen. I’ve built landing pages for different markets, created AI influencers, and generated images and videos for ads.
 
-### 📈 What I've done
-- Delivered **975M+ ad impressions** and **259K purchases** across the accounts I run.
-- Beat ROAS targets: **1.97x** against a **1.70** goal on a Hong Kong account, **0.92x** against **0.60** on a US account.
-- **5.12x** best month on my own brand, at a **60%** profit margin.
+## What I’m learning to build
 
-### 🛠️ What I do
-- **Meta Ads:** strategy, build, and daily optimization, from ABO/CBO testing through scaling.
-- **Creative:** ad copy and AI-made ad images with Claude Code and Nano Banana Pro.
-- **Funnels &amp; landing pages:** built with Manus and Claude Code, localized per market.
-- **Email/SMS, tracking, and reporting:** Klaviyo, Pixel and Conversions API, ManyChat.
+I’m learning Python, JavaScript and TypeScript through small projects as I prepare for my first open-source contribution. I use Codex and Antigravity to explore solutions, write tests and review changes.
 
-### 🧰 Tools
-`Meta Ads` · `Google Ads` · `TikTok Ads` · `Shopify` · `Klaviyo` · `ManyChat` · `Zapier` · `Notion` · `Claude Code` · `Nano Banana Pro` · `Manus`
+One recent exercise started with a familiar tracking problem. A campaign URL turned `Research & Development` into `Research ` because the ampersand started a new query parameter. I learned how `URLSearchParams` preserves the full value and how to test it with plus signs and non-English text.
 
----
+## My 2027 open-source roadmap
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://bit.ly/neilmartinez-linkedin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://fb.com/facebook.com/neilangelomartinez" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" /></a>
-<a href="https://instagram.com/martinezneil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" /></a>
-</p>
+- [ ] Contribute a tested fix or new test coverage to an existing project.
+- [ ] Build a UTM validator that catches tracking errors before a campaign goes live.
+- [ ] Publish a tool that checks ad dimensions, video duration and file formats locally.
+- [ ] Maintain a project by reviewing contributions and responding to user feedback.
+
+## Tools I use
+
+| Area | Tools |
+| --- | --- |
+| Advertising and analytics | Meta Ads, Google Ads, TikTok Ads, Meta Pixel, Conversions API |
+| Creative and landing pages | Nano Banana Pro, Manus, Claude Code, Shopify |
+| Automation and development | Klaviyo, ManyChat, Zapier, Codex, Antigravity, Git |
+
+If you’re building open-source tools for marketers or creators, I’d love to hear what you’re working on.
