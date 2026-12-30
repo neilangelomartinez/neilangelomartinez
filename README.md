@@ -22,8 +22,13 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-I’ve had **5 pull requests merged across 5 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
+I’ve had **10 pull requests merged across 10 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
 
+- **[Calco #41](https://github.com/leofdezzz/calco/pull/41)** — Fixed blurry waveforms when zooming or switching displays.
+- **[Gulliver #493](https://github.com/laaielichter/Gulliver/pull/493)** — Added a command to list pending approval requests.
+- **[YouTube Automation Agent #106](https://github.com/bilalsatti12/youtube-automation-agent/pull/106)** — Kept malformed video paths from interrupting activation reports.
+- **[Verilays #309](https://github.com/yinoni/verilays/pull/309)** — Documented how to verify a saved change before confirming it to a customer.
+- **[judgeSense #46](https://github.com/rohithreddybc/judgeSense/pull/46)** — Made prediction errors identify the file and exact line without exposing the data.
 - **[AutoXGB #676](https://github.com/esploro-group/autoxgb/pull/676)** — Added seasonal comparisons to forecast validation.
 - **[Composa Kit #50](https://github.com/malik-mueez/composa-kit/pull/50)** — Separated chart logic from React and added five tests.
 - **[ML Failure Lab #177](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177)** — Added runnable examples and tests for prediction CSVs.
