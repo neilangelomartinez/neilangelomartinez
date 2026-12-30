@@ -22,8 +22,9 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-I’ve had **11 pull requests merged across 11 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
+I’ve had **12 pull requests merged across 12 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
 
+- **[Network Traffic Classifier #24](https://github.com/moviii/network-traffic-classifier/pull/24)** — Added tests that catch mismatched accuracy scores across four saved benchmark results.
 - **[Typeform Response Doctor #5](https://github.com/aamirtechs/typeform-response-doctor/pull/5)** — Added response quality metrics by traffic source to text and JSON reports.
 - **[Calco #41](https://github.com/leofdezzz/calco/pull/41)** — Fixed blurry waveforms when zooming or switching displays.
 - **[Gulliver #493](https://github.com/laaielichter/Gulliver/pull/493)** — Added a command to list pending approval requests.
