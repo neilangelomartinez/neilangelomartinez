@@ -22,7 +22,16 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-I’ve had **13 pull requests merged across 13 projects**. [See the work on my portfolio](https://neilangelomartinez.github.io/#contributions).
+Maintainers have merged **21 of my pull requests across 18 projects**. [See the full portfolio](https://neilangelomartinez.github.io/#contributions).
+
+- **Anyface** — Added [separate CSV downloads](https://github.com/Tejo0507/anyface/pull/474) for tables in a single result, [a copy button for spreadsheets](https://github.com/Tejo0507/anyface/pull/241) and [randomized CSV tests](https://github.com/Tejo0507/anyface/pull/232).
+- **Rapid MMM** — Clarified [how to interpret model agreement](https://github.com/dataloton/rapid-mmm/pull/198) and documented [eight missing response fields](https://github.com/dataloton/rapid-mmm/pull/183).
+- **[OpenAgent Eval #697](https://github.com/OpenAgentHQ/openagent-eval/pull/697)** — Fixed a freshness check that could flag recently edited documents as outdated.
+- **[Java Optionals #282](https://github.com/martinfrancois/java-optionals-skill/pull/282)** — Stopped the evaluator from counting `true` as a point and taught it to recognize explicit slash commands.
+- **[SuiteSentry #73](https://github.com/Devesh-Yadav10/SuiteSentry/pull/73)** — Added an error message that names the empty XML file and the affected test run.
+
+<details>
+<summary>13 earlier contributions in analytics, AI evaluation and developer tools</summary>
 
 - **[Research Agent Skills #2257](https://github.com/KalarisLabs/research-agent-skills/pull/2257)** — Reviewed 13 prompts for causal inference and reported where the agent chose the wrong skill.
 - **[Network Traffic Classifier #24](https://github.com/moviii/network-traffic-classifier/pull/24)** — Added tests that catch mismatched accuracy scores across four saved benchmark results.
@@ -37,6 +46,8 @@ I’ve had **13 pull requests merged across 13 projects**. [See the work on my p
 - **[ML Failure Lab #177](https://github.com/sricharanreddycheruku/ml-failure-lab/pull/177)** — Added runnable examples and tests for prediction CSVs.
 - **[Smart Link Intelligence #223](https://github.com/Kuldeeep18/Smart-Link-Intelligence/pull/223)** — Fixed highlighting and hover behavior on the analytics map.
 - **[ContriDeck #20](https://github.com/SiddheshCodes4554/ContriDeck/pull/20)** — Explained how partial imports affect the displayed merge rate.
+
+</details>
 
 My [first merged PR](https://github.com/SiddheshCodes4554/ContriDeck/pull/20#pullrequestreview-6540186033) came from a question I’d ask as an analyst. How can three merges out of eight imported pull requests give a 75% merge rate? Only four were complete, so the denominator was four.
 
