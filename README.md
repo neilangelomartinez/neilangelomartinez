@@ -22,9 +22,11 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-Maintainers have merged **21 of my pull requests across 18 projects**. [See the full portfolio](https://neilangelomartinez.github.io/#contributions).
+Maintainers have merged **24 of my pull requests across 20 projects**. [Explore my portfolio](https://neilangelomartinez.github.io/#contributions).
 
-- **Anyface** — Added [separate CSV downloads](https://github.com/Tejo0507/anyface/pull/474) for tables in a single result, [a copy button for spreadsheets](https://github.com/Tejo0507/anyface/pull/241) and [randomized CSV tests](https://github.com/Tejo0507/anyface/pull/232).
+- **[Agentest #1942](https://github.com/srpadmanabhuni/agentest/pull/1942)** — Tested whether an evaluator can tell when a recipe assistant meets its success target. One run passed all three tasks and the other passed only one.
+- **[Agent Recovery Bench #292](https://github.com/ankitgoelcmu/agent-recovery-bench/pull/292)** — Wrote a guide to choosing an evaluation suite and reporting results, including why only 40 of 51 recovery cases have matching controls.
+- **Anyface** — Preserved [row names in web tables and CSV exports](https://github.com/Tejo0507/anyface/pull/643). Added [separate CSV downloads](https://github.com/Tejo0507/anyface/pull/474) for tables in a single result, [a copy button for spreadsheets](https://github.com/Tejo0507/anyface/pull/241) and [randomized CSV tests](https://github.com/Tejo0507/anyface/pull/232).
 - **Rapid MMM** — Clarified [how to interpret model agreement](https://github.com/dataloton/rapid-mmm/pull/198) and documented [eight missing response fields](https://github.com/dataloton/rapid-mmm/pull/183).
 - **[OpenAgent Eval #697](https://github.com/OpenAgentHQ/openagent-eval/pull/697)** — Fixed a freshness check that could flag recently edited documents as outdated.
 - **[Java Optionals #282](https://github.com/martinfrancois/java-optionals-skill/pull/282)** — Stopped the evaluator from counting `true` as a point and taught it to recognize explicit slash commands.
