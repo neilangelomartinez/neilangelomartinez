@@ -22,8 +22,9 @@ UTMKit started with a small problem. The ampersand in `Research & Development` s
 
 ## Open-source contributions
 
-Maintainers have merged **24 of my pull requests across 20 projects**. [Explore my portfolio](https://neilangelomartinez.github.io/#contributions).
+Maintainers have merged **25 of my pull requests across 21 projects**. [Explore my portfolio](https://neilangelomartinez.github.io/#contributions).
 
+- **[Video Sense #184](https://github.com/clean09/video-sense/pull/184)** — Made CSV and EDL export errors easier to diagnose by showing the operating system’s reason for the failure. The app now suggests checking for an open file only when access is denied.
 - **[Agentest #1942](https://github.com/srpadmanabhuni/agentest/pull/1942)** — Tested whether an evaluator can tell when a recipe assistant meets its success target. One run passed all three tasks and the other passed only one.
 - **[Agent Recovery Bench #292](https://github.com/ankitgoelcmu/agent-recovery-bench/pull/292)** — Wrote a guide to choosing an evaluation suite and reporting results, including why only 40 of 51 recovery cases have matching controls.
 - **Anyface** — Preserved [row names in web tables and CSV exports](https://github.com/Tejo0507/anyface/pull/643). Added [separate CSV downloads](https://github.com/Tejo0507/anyface/pull/474) for tables in a single result, [a copy button for spreadsheets](https://github.com/Tejo0507/anyface/pull/241) and [randomized CSV tests](https://github.com/Tejo0507/anyface/pull/232).
